@@ -1,0 +1,11 @@
+*.exe
+*.o
+*.obj
+*.pdb
+*.log
+*.dmp
+*.out
+*.bin
+*.sys
+__pycache__/
+NOTES_INTERNAL.md
