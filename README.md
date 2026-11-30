@@ -10,4 +10,6 @@ Fortinet shipped this as FG-IR-26-273 / CVE-2026-126259, scoped to FGSP + standa
 
 PoCs in `poc/`, captures in `pcaps/`, hashes in `SHA256SUMS`. Lab only. Do not aim this at anything you do not own.
 
+![](09_alias_pwned_me1n_enc.png)
+
 happy hack!
